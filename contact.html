@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anvik Hospital | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Anvik Hospital</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="appointment.html">Book Appointment</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Contact Us</h1>
+  <div class="grid two">
+    <section class="card">
+      <h2>Anvik Hospitals </h2>
+      <p><strong>Address:</strong> Main Road, Hayathnagar, Telangana</p>
+      <p><strong>Phone:</strong> +91 90000 00000</p>
+      <p><strong>Email:</strong> care@Anvik_hospital</p>
+      <p>We’re here to support patients and staff with timely, reliable care.</p>
+    </section>
+
+    <section class="card">
+      <h2>Feedback</h2>
+      <form action="feedback.jsp" method="post">
+        <div class="form-row">
+          <label for="fbName">Your Name</label>
+          <input id="fbName" name="fbName" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="fbEmail">Email</label>
+          <input id="fbEmail" name="fbEmail" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="fbMessage">Message</label>
+          <textarea id="fbMessage" name="fbMessage" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Feedback</button>
+      </form>
+      <div id="feedbackSuccess" class="alert success hidden">Thanks for your feedback!</div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Anvik Hospital</p>
+  <div class="links">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms</a>
+    <a href="#">Twitter</a>
+    <a href="#">LinkedIn</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anvik Hospital | Book Appointment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Anvik Hospital</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="appointment.html" class="active">Book Appointment</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Book Appointment</h1>
+  <form action="appointment.jsp" method="post">
+    <div class="form-row">
+      <label for="patientName">Patient Name</label>
+      <input id="patientName" name="patientName" type="text" required />
+    </div>
+<div class="form-row">
+<label for="doctorName">Select Doctor</label>
+<select id="doctorName" name="doctorName" required>
+<option value="">Choose a specialist</option>
+<option value="Dr. Ramesh (Cardiology)">Dr. Ramesh (Cardiology)</option>
+<option value="Dr. Priya (Neurology)">Dr. Priya (Neurology)</option>
+<option value="Dr. Sharma (Orthopedics)">Dr. Sharma (Orthopedics)</option>
+<option value="Dr. Anil (General Medicine)">Dr. Anil (General Medicine)</option>
+</select>
+</div>
+    <div class="form-row">
+      <label for="date">Date</label>
+      <input id="date" name="date" type="date" required />
+    </div>
+    <div class="form-row">
+      <label for="time">Time Slot</label>
+      <input id="time" name="time" type="time" required />
+    </div>
+    <div class="form-row">
+      <label for="status">Status</label>
+      <select id="status" name="status" required>
+        <option>Scheduled</option>
+        <option>Completed</option>
+        <option>Cancelled</option>
+      </select>
+    </div>
+    <button type="submit" class="btn">Confirm Booking</button>
+  </form>
+
+  <div id="appointmentSuccess" class="alert success hidden">Appointment booked successfully.</div>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Anvik Hospital</p>
+  <div class="links">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms</a>
+    <a href="#">Twitter</a>
+    <a href="#">LinkedIn</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

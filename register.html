@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anvik Hospital | Patient Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Anvik Hospital</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="register.html" class="active">Register</a>
+    <a href="appointment.html">Book Appointment</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Patient Registration</h1>
+  <form action="register.jsp" method="post">
+    <div class="form-row">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required />
+    </div>
+    <div class="form-row">
+      <label for="age">Age</label>
+      <input id="age" name="age" type="number" min="0" required />
+    </div>
+    <div class="form-row">
+      <label for="gender">Gender</label>
+      <select id="gender" name="gender" required>
+        <option value="">Select…</option>
+        <option>Female</option>
+        <option>Male</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="contact">Contact Number</label>
+      <input id="contact" name="contact" type="tel" pattern="[0-9]{10}" required placeholder="10-digit number" />
+    </div>
+    <div class="form-row">
+      <label for="address">Address</label>
+      <input id="address" name="address" type="text" required />
+    </div>
+    <div class="form-row">
+      <label for="history">Medical History</label>
+      <textarea id="history" name="history" rows="3" placeholder="Optional"></textarea>
+    </div>
+    <button type="submit" class="btn">Register</button>
+  </form>
+
+  <div id="patientSuccess" class="alert success hidden">Patient registered successfully.</div>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Anvik Hospital</p>
+  <div class="links">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms</a>
+    <a href="#">Twitter</a>
+    <a href="#">LinkedIn</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
